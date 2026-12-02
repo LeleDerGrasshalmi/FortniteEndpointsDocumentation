@@ -2,7 +2,7 @@
 
 URL: https://gc.svc.live.fngw.ol.epicgames.com/api/magpie/v2/deployment/:deploymentId/domain/:domain/account/:accountId/workspace/:workspace/linkMode/:linkMode/inventory <br/>
 Method: GET <br/>
-Auth Required: Yes (`MagpieService` Client Feature)
+Auth Required: Yes ([EOS Connect Token](../README.md), `MagpieService` Client Feature)
 
 ## Path Parameters
 
