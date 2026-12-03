@@ -1,8 +1,20 @@
 ## Content Service - Launch: Link (v4)
 
+Launches or queues a link/playlist on the connected Fortnite client for the authenticated user.
+
 URL: https://content-service.bfda.live.use1a.on.epicgames.com/api/content/v4/launch/link/:linkCode <br/>
 Method: POST <br/>
 Auth Required: Yes (user `eg1` access token)
+
+## Headers
+
+`Content-Type`: application/json
+
+<br/>
+
+```json
+{}
+```
 
 ## Path Parameters
 
@@ -11,6 +23,14 @@ Auth Required: Yes (user `eg1` access token)
 ---
 
 *Example Response*
+
+```json
+{
+  "status": "notified"
+}
+```
+
+*Example Response (queued)*
 
 ```json
 {
