@@ -43,6 +43,7 @@ Web APIs however are a bit different, these require web login cookies.
   - [Stats Proxy Service](./EpicGames/StatsProxyService)
   - [Tag Management Service](./EpicGames/TagManagementService)
   - [User Search Service](./EpicGames/UserSearchService)
+  - [Waiting Room Service](./EpicGames/WaitingRoomService)
   - [Wasp Service](./EpicGames/WaspService)
   - [Wex Service](./EpicGames/WexService)
   - [Web APIs](./EpicGames/Web)
