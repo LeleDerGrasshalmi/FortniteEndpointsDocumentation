@@ -11,9 +11,20 @@ Auth Required: Yes (Basic Authentication where the username is the Client Id and
 ## Parameters
 
 `grant_type`: The OAuth 2.0 grant type (e.g. `exchange_code`, `client_credentials`) <br/>
-`exchange_code`: (for `exchange_code`) The exchange code obtained from `/account/api/oauth/exchange` <br/>
+`exchange_code`: (for `exchange_code`) The exchange code obtained from [Exchange Code Create](../../AccountService/Authentication/ExchangeCode/Create.md) <br/>
 `token_type`: (optional) e.g. `epic_id` <br/>
 `deployment_id`: An EOS deployment ID (e.g. `62a9473a2dca46b29ccf17577fcf42d7` for `live-fn`)
+
+## Example Request
+
+```http
+POST /epic/oauth/v2/token HTTP/1.1
+Host: api.epicgames.dev
+Content-Type: application/x-www-form-urlencoded
+Authorization: Basic ZWM2ODRiOGM2ODdmNDc5ZmFkZWEzY2IyYWQ4M2Y1YzY6ZTFmMzFjMjExZjI4NDEzMTg2MjYyZDM3YTEzZmM4NGQ=
+
+grant_type=exchange_code&exchange_code=REDACTED&token_type=epic_id&deployment_id=62a9473a2dca46b29ccf17577fcf42d7
+```
 
 ---
 
