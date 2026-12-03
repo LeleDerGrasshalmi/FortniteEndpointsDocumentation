@@ -22,7 +22,7 @@ Auth Required: Yes (user `eg1` access token)
 
 ---
 
-*Example Response*
+*Example Response (client online)*
 
 ```json
 {
@@ -30,7 +30,7 @@ Auth Required: Yes (user `eg1` access token)
 }
 ```
 
-*Example Response (queued)*
+*Example Response (client offline, queued)*
 
 ```json
 {
