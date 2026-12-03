@@ -6,12 +6,6 @@ URL: https://content-service.bfda.live.use1a.on.epicgames.com/api/content/v4/lau
 Method: POST <br/>
 Auth Required: Yes (user `eg1` access token)
 
-## Headers
-
-`Content-Type`: application/json
-
-<br/>
-
 ```json
 {}
 ```
