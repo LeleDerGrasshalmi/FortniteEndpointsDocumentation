@@ -9,3 +9,11 @@ Auth Required: No
 *Example Response (no queue active)*
 
 `Status 204`
+
+*Example Response (queue active, shortened)*
+
+```json
+{
+  "expectedWait": 300
+}
+```
