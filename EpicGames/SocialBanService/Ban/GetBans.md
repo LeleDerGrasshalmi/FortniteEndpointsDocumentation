@@ -18,3 +18,27 @@ Auth Required: Yes (`social:ban:public:{accountId} READ`)
   "warnings": []
 }
 ```
+
+*Example Response (with active ban)*
+
+```json
+{
+  "bans": [
+    {
+      "acked": false,
+      "starts_at": "2026-08-06T10:02:24.934Z",
+      "duration_s": 2592000,
+      "name": {
+        "features": [
+          "TEXT_CHAT",
+          "VOICE_CHAT",
+          "FRIENDS_INVITES",
+          "MEDIA_UPLOAD",
+          "LFG"
+        ]
+      }
+    }
+  ],
+  "warnings": []
+}
+```
