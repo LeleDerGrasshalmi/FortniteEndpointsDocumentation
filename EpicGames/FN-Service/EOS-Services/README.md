@@ -3,6 +3,8 @@
 **_These APIs require EOS Connect authentication, an example how to get such an token is shown below._** <br/>
 _Therefore the permission(s) listed in the requests are policy permissions, not client permissions (thats how EOS works)_
 
+> If the account does not have an EOS Product User ID yet (`404 errors.com.epicgames.eos.auth.user_not_found`), pass the returned `continuation_token` to [Create User](./Auth/CreateUser.md).
+
 ---
 
 URL: https://api.epicgames.dev/auth/v1/oauth/token <br/>
