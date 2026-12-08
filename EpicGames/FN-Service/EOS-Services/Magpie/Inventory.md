@@ -14,12 +14,22 @@ Auth Required: Yes ([EOS Connect Token](../README.md), `MagpieService` Client Fe
 
 ## Query Parameters
 
-`moduleFilters`: Required, filter(s) in the format `{moduleId}:{itemFilter}` (URL-encoded). Use `*` for all items in a module, `|` to filter multiple item paths within a module (e.g. `{moduleId}:/MorningBell/Delilah/Item00|/MorningBell/Delilah/Item01`), or `,` to query multiple modules at once <br/>
+`moduleFilters`: Required, filter(s) in the format `{moduleId}:{itemFilter}` (URL-encoded). Use `*` for all items in a module, `|` to filter multiple item paths within a module (e.g. `{moduleId}:/MorningBell/TurtlePecan/Item00|/MorningBell/TurtlePecan/Item01`), or `,` to query multiple modules at once <br/>
 `includeMetadata`: Optional (`true`/`false`, defaults to `false`), includes `entitlementMetadata` and module-level `metadata` in the response
+
+## Known Module IDs
+
+| Feature | Season | `moduleId` | Filter / Notes |
+| --- | --- | --- | --- |
+| Sprites | Legacy / C7 | `05b7e211-c684-4622-a9e2-10e6ede94d60` | `*` |
+| Sprites | C7S3 | `70329e8f-f377-4a73-90cf-76b7ace87a07` | `*` |
+| Sprites | C8S1 | `9cdd0076-97b9-428c-913a-acb19654245e` | `*` (`Currency_ExtractionPoints` = Sprite Dust, etc.) |
+| Gizmos (Delilah) | Legacy | `8b991104-a282-4fa3-a5ba-3242cec8e739` | `/MorningBell/Delilah/Item00...` |
+| Gizmos (TurtlePecan) | C8S1 | `d5e519aa-b495-4104-93a1-e7b82f0a95dc` | `/MorningBell/TurtlePecan/Item00`, `Item01`, `Item03`, `Item05` (and `.../UnseenStatus`) |
 
 ---
 
-*Example Response (Sprites, shortened)*
+*Example Response (Sprites - C8S1, shortened)*
 
 ```json
 {
@@ -29,17 +39,19 @@ Auth Required: Yes ([EOS Connect Token](../README.md), `MagpieService` Client Fe
   "inventory": [
     {
       "counts": {
-        "Currency_ExtractionPoints": 198950,
-        "PeelyBones_Variant_A": 2,
-        "TreasureChest_Variant_A": 2
+        "Currency_ExtractionPoints": 14700,
+        "Knight_Variant_Base": 2,
+        "Nox_Variant_Base": 2,
+        "Burdee_Variant_Base": 2
       },
       "entitlementMetadata": {
-        "PeelyBones_Variant_A": "{\"xp\":2075,\"ml\":false,\"bdg\":1}",
-        "TreasureChest_Variant_A": "{\"xp\":3600,\"ml\":false,\"bdg\":3}"
+        "Knight_Variant_Base": "{\"xp\":75,\"ml\":false,\"bdg\":1}",
+        "Nox_Variant_Base": "{\"xp\":0,\"ml\":false,\"bdg\":0}",
+        "Burdee_Variant_Base": "{\"xp\":75,\"ml\":false,\"bdg\":1}"
       },
-      "metadata": "{\"EquippedVariant\":\"None\",\"StarterRelic\":\"None\",\"PityScore\":0}",
+      "metadata": "{\"EquippedVariant\":\"None\",\"StarterRelic\":\"Nox_Variant_Base\",\"PityScore\":0}",
       "metadataSchemaVersion": 0,
-      "moduleId": "05b7e211-c684-4622-a9e2-10e6ede94d60",
+      "moduleId": "9cdd0076-97b9-428c-913a-acb19654245e",
       "purchasedEntitlementConsequentialToGameplay": false
     }
   ],
@@ -48,7 +60,7 @@ Auth Required: Yes ([EOS Connect Token](../README.md), `MagpieService` Client Fe
 }
 ```
 
-*Example Response (Gizmos)*
+*Example Response (Gizmos - TurtlePecan)*
 
 ```json
 {
@@ -58,12 +70,9 @@ Auth Required: Yes ([EOS Connect Token](../README.md), `MagpieService` Client Fe
   "inventory": [
     {
       "counts": {
-        "/MorningBell/Delilah/Item00": 107,
-        "/MorningBell/Delilah/Item01": 660
+        "/MorningBell/TurtlePecan/Item05": 2
       },
-      "entitlementMetadata": {},
-      "metadataSchemaVersion": 0,
-      "moduleId": "8b991104-a282-4fa3-a5ba-3242cec8e739",
+      "moduleId": "d5e519aa-b495-4104-93a1-e7b82f0a95dc",
       "purchasedEntitlementConsequentialToGameplay": false
     }
   ],
