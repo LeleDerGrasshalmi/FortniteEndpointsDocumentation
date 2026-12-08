@@ -1,7 +1,7 @@
 ## KWS - Setting Definitions
 
-URL: https://api.kws.ol.epicgames.com/v1/epic-settings/public/users/:accountId/values \
-Method: GET \
+URL: https://api.kws.ol.epicgames.com/v1/epic-settings/public/users/:accountId/values <br/>
+Method: GET <br/>
 Auth Required: Yes (`epic-settings:public:games:{game} READ`)
 
 ## Path Parameters
@@ -10,11 +10,13 @@ Auth Required: Yes (`epic-settings:public:games:{game} READ`)
 
 ## Query Parameters
 
-`game`: For Fortnite it's `fn`
+`game`: For Fortnite it's `fn` <br/>
+`namespace`: (Optional) Comma separated namespaces, e.g. `chat,party` <br/>
+`settingName`: (Optional) Comma separated setting names, e.g. `text,voice`
 
 ---
 
-_Example Response (shortened)_
+*Example Response (shortened)*
 
 ```json
 {
