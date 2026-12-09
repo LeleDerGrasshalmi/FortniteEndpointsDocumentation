@@ -3,6 +3,8 @@
 **_These APIs require EOS Connect authentication, an example how to get such an token is shown below._** <br/>
 _Therefore the permission(s) listed in the requests are policy permissions, not client permissions (thats how EOS works)_
 
+**Note**: Endpoints in this folder require your token to be prefixed with `Bearer ` (case-sensitive), unlike other endpoints that accept it case insensitively.
+
 ---
 
 URL: https://api.epicgames.dev/auth/v1/oauth/token <br/>
@@ -17,7 +19,7 @@ Auth Required: Yes (Basic Authentication where the username is the Client Id and
 
 `grant_type`: `external_auth` <br/>
 `external_auth_type`: `epicgames_access_token` <br/>
-`external_auth_token`: Your normal epic games access token (EG1, Opaque, EAS) <br/>
+`external_auth_token`: Your normal [epic games access token](../../AccountService/Authentication/Token.md) (eg1 or epic_id) <br/>
 `deployment_id`: The Deployment Id from env configuration, for `live-fn` it is `62a9473a2dca46b29ccf17577fcf42d7` <br/>
 `nonce`: Random nonce string
 
@@ -34,7 +36,7 @@ X-Epic-Correlation-ID: EOS-REDACTED
 User-Agent: EOS-SDK/1.16.3000-33300249 (Windows/10.0.19041.4165.64bit) Fortnite/++Fortnite+Release-30.00-CL-33962396
 X-EOS-Version: 1.16.3000-33300249
 
-grant_type=external_auth&external_auth_type=epicgames_access_token&external_auth_token=REDACTED&deployment_id=62a9473a2dca46b29ccf17577fcf42d7&nonce=REDACTED
+grant_type=external_auth&external_auth_type=epicgames_access_token&external_auth_token=REDACTED&deployment_id=62a9473a2dca46b29ccf17577fcf42d7&nonce=_
 ```
 
 ---
