@@ -41,6 +41,7 @@ Web APIs however are a bit different, these require web login cookies.
   - [Presence Service](./EpicGames/PresenceService)
   - [PRM Dialog Service](./EpicGames/PRMDialogService)
   - [Public Key Service](./EpicGames/PublicKeyService)
+  - [Social Ban Service](./EpicGames/SocialBanService)
   - [Stats Proxy Service](./EpicGames/StatsProxyService)
   - [Tag Management Service](./EpicGames/TagManagementService)
   - [User Search Service](./EpicGames/UserSearchService)
