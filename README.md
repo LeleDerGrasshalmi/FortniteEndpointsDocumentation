@@ -4,7 +4,7 @@
 
 If you are new to this, you should first check out the [getting started guide for authentication](./EpicGames/AccountService/Authentication/README.md#getting-started).
 
-All requests that require normal authentication require the `Authorization` header with the access token, like `bearer {accessToken}`. <br/>
+All requests that require normal authentication require the `Authorization` header with the access token, like `Bearer {accessToken}`. <br/>
 Web APIs however are a bit different, these require web login cookies.
 
 ## Content
@@ -17,6 +17,7 @@ Web APIs however are a bit different, these require web login cookies.
   - [Data Asset Directory Service](./EpicGames/DataAssetDirectoryService)
   - [EGS Platform Service](./EpicGames/EGSPlatformService)
   - [Emerald Service](./EpicGames/EmeraldService)
+  - [Entitlement Service](./EpicGames/EntitlementService)
   - [Events Service](./EpicGames/EventsService)
   - [FN - Service](./EpicGames/FN-Service)
   - [FN - Content API](./EpicGames/FN-Content)
@@ -39,10 +40,12 @@ Web APIs however are a bit different, these require web login cookies.
   - [Pops Service](./EpicGames/PopsService)
   - [Presence Service](./EpicGames/PresenceService)
   - [PRM Dialog Service](./EpicGames/PRMDialogService)
+  - [Public Key Service](./EpicGames/PublicKeyService)
   - [SOCS Service](./EpicGames/SOCSService)
   - [Stats Proxy Service](./EpicGames/StatsProxyService)
   - [Tag Management Service](./EpicGames/TagManagementService)
   - [User Search Service](./EpicGames/UserSearchService)
+  - [Waiting Room Service](./EpicGames/WaitingRoomService)
   - [Wasp Service](./EpicGames/WaspService)
   - [Wex Service](./EpicGames/WexService)
   - [Web APIs](./EpicGames/Web)

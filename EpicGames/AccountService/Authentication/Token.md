@@ -18,13 +18,14 @@ Auth Required: Yes (Basic Authentication where the username is the Client Id and
 `deployment_id`: (optional) an EOS [deployment id](https://dev.epicgames.com/docs/dev-portal/product-management#deployments) <br/>
 `token_type`: (optional) see below
 
-| Token Type | Allowed | Description                                                                                                                                          |
-| ---------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `*`        | ✅      | A 16 byte hexadecimal session id. (default)                                                                                                          |
-| `eg1`      | ✅      | A signed jwt prefixed with `eg1~`.                                                                                                                   |
-| `ep1`      |         | An encrypted jwt prefixed with `ep1~`. Can be gotten with the external_auth grant type or from the [PlatformToken API](../Account/PlatformToken.md). |
-| `epic_id`  |         | A signed jwt used for EOS. Can be gotten from [EOS Auth Web APIs](https://dev.epicgames.com/docs/web-api-ref/authentication).                        |
-| `id_token` |         | An OpenID Connect token. Can be gotten from [EOS Auth Web APIs](https://dev.epicgames.com/docs/web-api-ref/authentication) with the openid scope.    |
+| Token Type  | Allowed | Description                                                                                                                                          |
+| ----------- | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `opaque`    | ✅      | A 16 byte hexadecimal session id. (default for most clients)                                                                                         |
+| `eg1`       | ✅      | A signed jwt prefixed with `eg1~`.                                                                                                                   |
+| `ep1`       |         | An encrypted jwt prefixed with `ep1~`. Can be gotten with the external_auth grant type or from the [PlatformToken API](../Account/PlatformToken.md). |
+| `epic_id`   |         | A signed jwt used for EOS. Can be gotten from [EOS Auth Web APIs](https://dev.epicgames.com/docs/web-api-ref/authentication).                        |
+| `epic_id_r` |         | A signed jwt used for EOS refresh tokens. Can be gotten from [EOS Auth Web APIs](https://dev.epicgames.com/docs/web-api-ref/authentication).         |
+| `id_token`  |         | An OpenID Connect token. Can be gotten from [EOS Auth Web APIs](https://dev.epicgames.com/docs/web-api-ref/authentication) with the openid scope.    |
 
 <br/>
 
