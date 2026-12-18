@@ -1,4 +1,4 @@
-## Library Service - Tags
+## Library Service - Tags: Get Tags
 
 Localized names of the store tags of one group. Library items list their tags by id (see [Library Items](./V2/LibraryItems.md)).
 
@@ -33,4 +33,4 @@ Auth Required: Yes (`library:public:tags READ`)
 }
 ```
 
-`epicfeature` contains `Achievements` (`19847`) and `Cloud Saves` (`21894`). A user token of the `egs-desktop` client (`c85f4c6238b04d3399bc0080e83b83fc`) has the permission; a `launcherAppClient2` token gets `errors.com.epicgames.common.missing_permission` (403).
+`epicfeature` contains `Achievements` (`19847`) and `Cloud Saves` (`21894`). A user token of the launcher 0.137 `egs-desktop` client (`c85f4c6238b04d3399bc0080e83b83fd`, e.g. from an exchange code) has the permission; a `launcherAppClient2` token gets `errors.com.epicgames.common.missing_permission` (403).

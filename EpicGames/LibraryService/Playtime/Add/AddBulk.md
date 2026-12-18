@@ -38,7 +38,7 @@ Auth Required: Yes (`library:public:{accountId}:playtime UPDATE`)
 
 The interval is added to the artifact's total right away (a 2 minute interval raised `totalTime` from [Artifact Playtime](../Info/Artifact.md) by exactly 120). An interval whose `endTime` is before its `startTime` also returns 204 but adds nothing.
 
-*Example Response (`playtimeAddList` empty)*
+*Example Response (`playtimeAddList` empty or missing)*
 
 ```json
 {
