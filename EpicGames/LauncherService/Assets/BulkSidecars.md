@@ -1,8 +1,10 @@
 ## Launcher Service - Assets: Bulk Sidecars
 
-Despite the `PUT` method this is a read, it only returns the sidecars of the requested apps. Apps without a sidecar are left out.
+Despite the `PUT` method this is a read, it only returns the sidecars of the requested apps. Apps without a sidecar are left out. Every requested app must be owned by the account, otherwise the whole request fails with `not_entitled`.
 
-URL: https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/public/assets/bulk/sidecars Method: PUT Auth Required: Yes
+URL: https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/public/assets/bulk/sidecars <br/>
+Method: PUT <br/>
+Auth Required: Yes
 
 ```json
 [
@@ -55,6 +57,19 @@ URL: https://launcher-public-service-prod06.ol.epicgames.com/launcher/api/public
     "SidecarKey{appName='UE_4.4', namespace='ue', catalogItemId='3ddb1bad6e004b99a7192c1a29f2318a'}"
   ],
   "numericErrorCode": 30016,
+  "originatingService": "launcher-service",
+  "intent": "prod"
+}
+```
+
+*Example Response (403, an app is not owned)*
+
+```json
+{
+  "errorCode": "errors.com.epicgames.launcher.not_entitled",
+  "errorMessage": "missing entitlement.",
+  "messageVars": [],
+  "numericErrorCode": 30000,
   "originatingService": "launcher-service",
   "intent": "prod"
 }

@@ -72,7 +72,7 @@ The `queryParams` token of each mirror (`cf_token`, `ak_token`, `f_token`) is `<
 }
 ```
 
-*Example Response (title without an Epic build, e.g. installed through the EA app)*
+*Example Response (404, no build for this platform, e.g. Fortnite on `Linux`, or a title installed through the EA app)*
 
 ```json
 {

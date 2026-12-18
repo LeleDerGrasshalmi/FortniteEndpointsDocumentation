@@ -8,9 +8,9 @@ Auth Required: Yes
 {
   "appKeys": [
     {
-      "artifactId": "Grunt",
-      "catalogId": "9d60f0d4300a407e817ce5548f12f12d",
-      "sandboxId": "5b325322a4c04b9e9e780b9a1e9b2d70"
+      "artifactId": "Fortnite",
+      "catalogId": "4fe75bbc5a674f4f9b356b5c90567da5",
+      "sandboxId": "fn"
     }
   ]
 }
@@ -32,15 +32,22 @@ Auth Required: Yes
 
 *Example Response*
 
+Apps the account does not own or that have no build for `platform` are left out (e.g. `Linux` returns `[]` for Fortnite). `metadata` and `sdMetaHash` are only present when the build has them.
+
 ```json
 [
   {
-    "appName": "Grunt",
+    "appName": "Fortnite",
+    "assetId": "Fortnite",
+    "buildVersion": "++Fortnite+Release-44.10-CL-61568780-Windows",
+    "catalogItemId": "4fe75bbc5a674f4f9b356b5c90567da5",
     "labelName": "Live-Windows",
-    "buildVersion": "1.2-aeeb6200374fc01a6a51c3006846a350febeb243.21-Win",
-    "catalogItemId": "9d60f0d4300a407e817ce5548f12f12d",
-    "namespace": "5b325322a4c04b9e9e780b9a1e9b2d70",
-    "assetId": "Grunt"
+    "metadata": {
+      "hasDependencyConfig": true,
+      "installationPoolId": "FortniteInstallationPool"
+    },
+    "namespace": "fn",
+    "sdMetaHash": "c7f01216bd3d37ef6b4eae08bf34ecf670b908ca37770031b60c5424afcc7ab8"
   }
 ]
 ```
@@ -62,9 +69,10 @@ Auth Required: Yes
 
 ```json
 {
-  "errorCode": "errors.com.epicgames.common.json_mapping_error",
-  "errorMessage": "Json mapping failed.",
-  "numericErrorCode": 1019,
+  "errorCode": "errors.com.epicgames.common.json_parse_error",
+  "errorMessage": "Sorry, we were unable to parse the JSON you sent. Please ensure that you sent valid JSON.",
+  "messageVars": [],
+  "numericErrorCode": 1020,
   "originatingService": "launcher-service",
   "intent": "prod"
 }
