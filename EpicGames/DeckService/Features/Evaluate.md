@@ -1,8 +1,12 @@
-## Deck - Evaluate Features
+## Deck - Features: Evaluate Features
 
 URL: https://distro-gateway-prod.ol.epicgames.com/deck/v1/features <br/>
 Method: POST <br/>
 Auth Required: No
+
+## Headers
+
+`Content-Type`: application/json
 
 ## Body
 
