@@ -2,6 +2,8 @@
 
 Avatars of your friends, of the members of a party, or of the members of group chats.
 
+Currently returns 403, see the [Status](../README.md#status) note.
+
 URL (friends): https://api.epicgames.dev/epic/avatar/v1/:deploymentId/assignments/friends <br/>
 URL (party): https://api.epicgames.dev/epic/avatar/v1/:deploymentId/assignments/party/:partyId <br/>
 URL (groups): https://api.epicgames.dev/epic/avatar/v1/:deploymentId/assignments/groups <br/>
@@ -42,5 +44,18 @@ Auth Required: Yes (Account Auth)
 {
   "assignments": [],
   "failedAccountIds": []
+}
+```
+
+*Example Response (403, current state)*
+
+```json
+{
+  "errorCode": "403",
+  "errorMessage": "Account is not entitled to access this deployment",
+  "intent": "prod",
+  "messageVars": [],
+  "numericErrorCode": -1,
+  "originatingService": "avatar-service-v2-api"
 }
 ```

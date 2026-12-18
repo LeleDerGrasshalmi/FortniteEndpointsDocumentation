@@ -1,5 +1,7 @@
 ## Avatar Service - Avatar Settings
 
+Currently returns 403, see the [Status](../README.md#status) note.
+
 URL: https://api.epicgames.dev/epic/avatar/v1/:deploymentId/accounts/:accountId/settings <br/>
 Method: GET <br/>
 Auth Required: Yes (Account Auth)
@@ -20,5 +22,18 @@ Auth Required: Yes (Account Auth)
     "url": "https://cosmo.fdeb.live.use1a.on.epicgames.com/cdn-cgi/image/height={},format=png/v1/item/HNbvcohOxY4TnWtpDLdeUInh7V_DipmSPvrhzLo6A6I/png"
   },
   "sync": true
+}
+```
+
+*Example Response (403, current state)*
+
+```json
+{
+  "errorCode": "403",
+  "errorMessage": "Account is not entitled to access this deployment",
+  "intent": "prod",
+  "messageVars": [],
+  "numericErrorCode": -1,
+  "originatingService": "avatar-service-v2-api"
 }
 ```
