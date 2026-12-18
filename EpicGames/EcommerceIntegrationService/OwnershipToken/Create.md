@@ -1,4 +1,4 @@
-## Ecommerce Integration Service - Ownership Token
+## Ecommerce Integration Service - Ownership Token: Create
 
 Creates an ownership verification token for catalog items. Games whose catalog item has the custom attribute `OwnershipToken` set to `true` (e.g. Hogwarts Legacy, Just Cause 4) expect it at launch, written to a file passed with `-epicovt=<path>`.
 
@@ -16,7 +16,8 @@ Auth Required: Yes (Bearer access token)
 
 ## Body
 
-`nsCatalogItemId`: `{namespace}:{catalogItemId}` of the item
+`nsCatalogItemId`: `{namespace}:{catalogItemId}` of the item <br/>
+`sandboxId`: Alternative to `nsCatalogItemId`, returns an `ent` entry for every owned item in that namespace
 
 ---
 
@@ -48,4 +49,4 @@ The token is `egoc1~` followed by a JWT (RS512) valid for 5 minutes. Decoded pay
 }
 ```
 
-An item that is not owned still returns 200, with `"owned": false`. A request without `nsCatalogItemId` returns 500 `errors.com.epicgames.common.server_error`.
+An item that is not owned still returns 200, with `"owned": false`. A request without `nsCatalogItemId` and `sandboxId` returns 400 `errors.com.epicgames.ecommerce.integration.invalid_parameter` (`The form parameter [nsCatalogItemId] and [sandboxId] can not both null.`).
