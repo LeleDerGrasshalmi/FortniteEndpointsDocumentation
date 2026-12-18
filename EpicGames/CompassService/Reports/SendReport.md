@@ -1,6 +1,8 @@
 ## Compass Service - Reports: Send Report
 
-URL: https://compass-service-prod.ecosec.on.epicgames.com/compass/v1/namespace/eos/new_social_overlay_report Method: POST Auth Required: Yes (Account Auth)
+URL: https://compass-service-prod.ecosec.on.epicgames.com/compass/v1/namespace/eos/new_social_overlay_report <br/>
+Method: POST <br/>
+Auth Required: Yes (Account Auth)
 
 ```json
 {
