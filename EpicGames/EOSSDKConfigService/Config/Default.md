@@ -1,8 +1,12 @@
-## EOS SDK Config Service - Default Config
+## EOS SDK Config Service - Config: Default Config
 
 URL: https://api.epicgames.dev/sdk/v1/default <br/>
 Method: GET <br/>
 Auth Required: No
+
+## Query Parameters
+
+`platformId`: SDK platform id, e.g. `WIN` or `LNX` (optional, the same config is returned for every platform)
 
 ---
 
@@ -46,6 +50,6 @@ Auth Required: No
       "BaseUrl": "https://api.epicgames.dev/epic/chat"
     }
   },
-  "watermark": 794601937
+  "watermark": -298344172
 }
 ```
