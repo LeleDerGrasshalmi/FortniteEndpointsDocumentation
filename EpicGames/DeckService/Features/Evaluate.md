@@ -19,7 +19,7 @@ Auth Required: No
       "environment": "prod",
       "os": "windows",
       "arch": "x86_64",
-      "currentVersion": "0.115.0+gd6d2ef8",
+      "currentVersion": "0.137.0+gee72a20",
       "releaseChannel": "stable"
     },
     "user": {
