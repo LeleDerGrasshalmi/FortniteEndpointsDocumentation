@@ -1,6 +1,6 @@
-## Catalog Service - Shared Bulk Items
+## Catalog Service - Catalog: Shared Bulk Items
 
-Like [Bulk Items](./BulkItems.md), but without a namespace: items from different namespaces can be requested together, and items you do not own are returned too.
+Like [Bulk Items](./BulkItems.md), but without a namespace: items from different namespaces can be requested together. Items the account does not own are returned too.
 
 URL: https://catalog-public-service-prod06.ol.epicgames.com/catalog/api/shared/bulk/items <br/>
 Method: GET <br/>
@@ -36,7 +36,7 @@ Auth Required: Yes
         "id": "6eec1fba0c494bb8bf157073483ffc4e",
         "appId": "Fortnite",
         "compatibleApps": [],
-        "platform": ["Windows", "Mac", "Android"],
+        "platform": ["Windows", "Android", "iOS"],
         "dateAdded": "2014-09-11T00:00:00.000Z"
       }
     ],
