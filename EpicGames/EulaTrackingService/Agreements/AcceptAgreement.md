@@ -1,4 +1,4 @@
-## EULA Tracking Service - Accept Agreement
+## EULA Tracking Service - Agreements: Accept Agreement
 
 URL: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/public/agreements/:key/version/:version/account/:accountId/accept <br/>
 Method: POST <br/>

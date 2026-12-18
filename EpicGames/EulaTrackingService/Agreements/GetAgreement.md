@@ -1,4 +1,4 @@
-## EULA Tracking Service - Get Pending Agreement
+## EULA Tracking Service - Agreements: Get Pending Agreement
 
 URL: https://eulatracking-public-service-prod06.ol.epicgames.com/eulatracking/api/public/agreements/:key/account/:accountId <br/>
 Method: GET <br/>
@@ -6,7 +6,7 @@ Auth Required: Yes (Account Auth)
 
 ## Path Parameters
 
-`key`: Agreement key, e.g. `epicgames_tos`, `egstore`, `emporium`, `uefn` <br/>
+`key`: Agreement key, e.g. `epicgames_tos`, `egstore`, `emporium`, `uefn`, `postparty` <br/>
 `accountId`: Your Account Id
 
 ## Query Parameters
@@ -15,7 +15,7 @@ Auth Required: Yes (Account Auth)
 
 ---
 
-*Example Response*: Status 204 (nothing to accept)
+*Example Response*: Status 204 (nothing to accept, also once the current version was accepted)
 
 *Example Response (pending, `body` shortened)*
 
@@ -38,3 +38,5 @@ Auth Required: Yes (Account Auth)
   "hasResponse": false
 }
 ```
+
+An unknown `key` returns 404 `errors.com.epicgames.eulatracking.agreement_not_found` (31003).
